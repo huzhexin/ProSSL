@@ -1,0 +1,32 @@
+# Data files (too large for git)
+data/
+checkpoints/
+
+# Logs
+*.log
+experiment_log.txt
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Results (can be regenerated)
+results/
